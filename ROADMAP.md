@@ -1,6 +1,14 @@
 # Next experiments
 
-1. **AI Product Economics Simulator** — Compare model routing, token costs and pricing against a target gross margin.
-2. **AI PM Toolkit** — Publish reusable discovery questions, launch criteria and evaluation templates from the two prototypes.
+I’m exploring three questions across enterprise and consumer products.
 
-Later ideas include an industrial knowledge assistant with source citations, a plant gift advisor and an approval dashboard for AI agents. These are ideas, with no release commitments.
+1. **Industrial knowledge assistant** — Can a reviewer verify an engineering answer against the right revision of a manual? Start with fictional documents and a keyword search baseline.
+2. **Agent approval dashboard** — Which actions need a person to review, and what evidence helps them spot a mistake?
+3. **Gift advisor** — Can a short list of care and delivery constraints make choosing a plant easier?
+
+These are ideas with no release commitments.
+
+## Available now
+
+- [AI Product Economics](https://rihard0.github.io/ai-product-economics/) compares model routing, cost and margin assumptions.
+- [AI PM Skills Toolkit](https://rihard0.github.io/ai-pm-toolkit/) provides eight reusable worksheets and agent skills.

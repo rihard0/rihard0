@@ -12,12 +12,14 @@ Bologna, Italy · [Portfolio](https://rihard0.github.io/Portfolio/) · [LinkedIn
 
 | Project | Decision to explore | Walkthrough |
 |---|---|---|
+| [AI Product Economics](https://github.com/rihard0/ai-product-economics) | Can a €5 plan meet a 70% margin and a 90% quality target? | [Change the model mix](https://rihard0.github.io/ai-product-economics/) |
+| [AI PM Skills Toolkit](https://github.com/rihard0/ai-pm-toolkit) | What evidence would justify a pilot? | [Use eight worksheets](https://rihard0.github.io/ai-pm-toolkit/) |
 | [Integration Readiness AI](https://github.com/rihard0/integration-readiness-ai) | Can engineering start work on this ERP handoff? | [Review the spec](https://rihard0.github.io/integration-readiness-ai/) |
 | [Feedback Intelligence](https://github.com/rihard0/feedback-intelligence) | Should 32 dashboard requests outrank 21 sync issues? | [Inspect the evidence](https://rihard0.github.io/feedback-intelligence/) |
 | [Green Thumb](https://github.com/rihard0/green-thumb-gifting) | Would a €2 credit turn a gift recipient into a customer? | [Try both journeys](https://rihard0.github.io/green-thumb-gifting/) |
 | [Product portfolio](https://github.com/rihard0/Portfolio) | Which custom work should become a SaaS product? | [Read the cases](https://rihard0.github.io/Portfolio/) |
 
-The AI demos use prepared examples. The Python apps support live inference and include reproducible baseline evaluations.
+All six walkthroughs work without an API key. The simulator uses illustrative prices and pass rates. The integration and feedback demos use prepared examples, with reproducible baseline tests in their Python repositories.
 
 ## How I work
 
